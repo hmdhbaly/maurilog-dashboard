@@ -1,0 +1,9 @@
+id,plate,model,type,driver,status
+ML-T001,NKT-1142-A,Scania R500,Citerne 30m³,Mokhtar Ould Ahmed,Actif
+ML-T002,NKT-2287-B,Mercedes Actros 2545,Plateau 20T,Sidi Mohamed Ould Brahim,Actif
+ML-T003,NKT-3391-C,Volvo FH16,Citerne 40m³,Abdallahi Ould Cheikh,Actif
+ML-T004,NDH-4450-D,MAN TGX 26.540,Benne déchets 15m³,Ahmed Ould Vall,Maintenance
+ML-T005,NKT-5512-E,Scania P410,Citerne 25m³,Isselmou Ould Mohamed,Actif
+ML-T006,ZRT-6621-F,Renault T520,Benne déchets 20m³,Cheikh Ould Diallo,Actif
+ML-T007,NKT-7734-G,Volvo FMX 460,Plateau 30T,Mamadou Sy,Actif
+ML-T008,NDH-8845-H,Mercedes Actros 3348,Citerne 35m³,Brahim Ould Cheikh,Hors service

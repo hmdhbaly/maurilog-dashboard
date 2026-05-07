@@ -1,0 +1,9 @@
+id,name,sector,city,contract
+CLI-001,SMHPM – Société Mauritanienne des Hydrocarbures,Hydrocarbures,Nouakchott,Annuel
+CLI-002,Kinross Tasiast Gold Mine,Minier,Inchiri,Trimestriel
+CLI-003,Mauritanie Électricité (SOMELEC),Énergie,Nouakchott,Annuel
+CLI-004,Port Autonome de Nouakchott (PAN),Logistique,Nouakchott,Mensuel
+CLI-005,Cimenterie de Mauritanie (CIMAURITANIE),Industrie,Nouakchott,Annuel
+CLI-006,Société Nationale Industrielle et Minière (SNIM),Minier,Zouerate,Annuel
+CLI-007,Total Mauritanie,Hydrocarbures,Nouakchott,Trimestriel
+CLI-008,GE Power Mauritanie,Énergie,Nouadhibou,Mensuel
